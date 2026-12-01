@@ -1190,7 +1190,7 @@ PATH_RISK = [
 
 BANK_OK = True
 
-APP = "tesss3ract-x-Vhost"
+APP = "TESS3RACT_X FUZZING GUI"
 VER = "6.0-neo"
 
 # ------------------------------------------------------- modern UI theme palettes
