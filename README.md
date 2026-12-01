@@ -1,5 +1,7 @@
 # TESS3RACT_X FUZZING GUI
 
+Inspired by @GODFATHERORWA.
+
 A desktop interface for exploring web paths and virtual hosts during authorized security testing. It brings wordlists, scanning controls, and results into one window, with a built-in engine and optional ffuf support.
 
 ## Requirements
@@ -47,4 +49,3 @@ Auto-Filter samples missing paths to suggest a response-size filter. Check the r
 
 Use this tool only on systems you are authorized to test. Scans send requests to the target; choose the scope and request rate accordingly. Settings and recent targets are stored locally in `~/.tesss3ract/config.json`.
 
-Inspired by @GODFATHERORWA.
